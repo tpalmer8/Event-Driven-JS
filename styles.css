@@ -1,0 +1,15 @@
+body{
+    background-color: gold;
+    margin: 100px auto;
+    margin-left: 500px;
+}
+
+img{
+    border-radius: 10px;
+    width: 250px;
+    height: 250px;
+}
+
+button{
+    margin-left: 80px;
+}
